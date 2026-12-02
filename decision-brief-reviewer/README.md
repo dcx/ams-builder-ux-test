@@ -1,6 +1,6 @@
 # Decision Brief Reviewer
 
-Stress-tests a product or policy decision brief from independent perspectives, then synthesizes key risks and recommendations.
+Stress-tests a product or policy decision brief from independent perspectives, then synthesizes key risks and recommendations. (v2)
 
 > **Principles:** Prevent groupthink · Preserve disagreements  
 > **Best on:** ChatGPT (Paid), Claude (Paid), Claude Code, Codex · *Works on Free / single chat with staged fallback* · **Size:** ~4 agent runs
